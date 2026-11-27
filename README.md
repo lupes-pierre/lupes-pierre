@@ -2,7 +2,6 @@
 
 
 [![GitHub Followers](https://img.shields.io/github/followers/lupes-pierre?label=Follow\&style=social)](https://github.com/lupes-pierre)
-
 [![Years of Experience](https://img.shields.io/badge/10%2B%20Years-Expert-%23FF6B00)](https://github.com/lupes-pierre)
 
 
